@@ -1,0 +1,3 @@
+For the integration into CATMAID, the SOPNET pipeline got split into data providers and a solver. The data providers operate on the scale of [blocks](Decomposition#Blocks), the solver on the scale of [cores](Decomposition#Cores). Reconstruction of (sub)volumes are initiated by from the CATMAID side via [Django and Celery](Overview).
+
+Data needed to run SOPNET on a core is provided by data stores, which abstract a remote database. The stores fail to provide the data if it hasn't been generated, yet. In this case, the solver quits with a data request that has to be handled externally.
