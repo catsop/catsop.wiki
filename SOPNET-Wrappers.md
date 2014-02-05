@@ -1,4 +1,4 @@
-Each level of the SOPNET data pyramid is made available via Python wrappers. The wrappers are supposed to guarantee the presence of data in certain [blocks](Decomposition) of the volume and are therefore called /guarantors/. Each of the guarantors can fail to provide the desired content because of missing data in a lower level. In this case, it returns with a data request addressed to a lower level guarantor. These requests will be handled by the celery task that called the wrapper.
+Each level of the SOPNET data pyramid is made available via Python wrappers. The wrappers are supposed to guarantee the presence of data in certain [blocks](Decomposition) of the volume and are therefore called _guarantors_. Each of the guarantors can fail to provide the desired content because of missing data in a lower level. In this case, it returns with a data request addressed to a lower level guarantor. These requests will be handled by the celery task that called the wrapper.
 
 ## SliceGuarantor
 
