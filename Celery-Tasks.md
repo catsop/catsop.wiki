@@ -1,4 +1,4 @@
-# Celery tasks related to guarantors:
+## Celery tasks related to guarantors:
 
 These tasks correspond to data requests for [blocks or cores](Decompostion), being processed by the respective guarantors. Whenever one of the guarantors failed with a data request, the calling celery task has to forward the request. For that, lower-level guarantor tasks have to be submitted that will produce the requested data. A retry-task of the original request has to be submitted as well, which will be executed once the lower-level tasks finished.
 
@@ -13,7 +13,7 @@ On fail, creates SliceGuarantorTasks and schedules itself for retry.
 ### SolutionGuarantorTask
 On fail, creates SegmentGuarantorTasks and schedules itself for retry.
 
-# Higher-level tasks
+## Higher-level tasks
 
 The guarantor tasks are submitted by higher level tasks that roughly correspond to the possible [use cases](Use Cases):
 
