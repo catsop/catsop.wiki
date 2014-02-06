@@ -10,7 +10,7 @@ Extracts slices for a set of blocks and stores them in the database.
 * slice extraction parameters
 
 ### Returns:
-* image data request (only if membrane probability images are not always present)
+* nothing, slice extraction can not fail
 
 ## SegmentGuarantor
 
