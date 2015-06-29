@@ -15,7 +15,7 @@
 ## Catsop configuration
 SOPNET_BACKEND_TYPE = 'postgresql'
 SOPNET_CATMAID_HOST = 'localhost:8000'
-SOPNET_COMPONENT_DIR = '/tmp/catsop'
+SOPNET_COMPONENT_DIR = '<component_dir>'
 SOPNET_STACK_SCALE = 0 
 SOPNET_BLOCK_WIDTH = 512 
 SOPNET_BLOCK_HEIGHT = 512 
@@ -36,6 +36,6 @@ try:
 except NameError:
      STATICFILES_DIRS = (('slicemasks', SOPNET_COMPONENT_DIR),)
 ```
-7. Create writable directory `/tmp/catsop`.
+The `<component_dir>` is supposed to be a writable directory, where the slice images will be stored.
 
 This concludes the installation. Next, [create stacks and a project](Create New Stacks and Project).
